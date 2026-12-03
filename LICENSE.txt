@@ -1,0 +1,13 @@
+WTFH Free-Use License
+Copyright (c) 2026 [William Lund]
+
+You may download, install, and use the official release of WTFH
+free of charge. You may share a link to the official release.
+
+You must obtain prior written permission from the copyright holder
+to modify WTFH or distribute a modified version, except where
+applicable law permits those acts without permission.
+
+For permission, contact [https://github.com/NoZoul].
+
+All other rights are reserved.
